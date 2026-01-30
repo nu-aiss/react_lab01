@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imperative Toggle Highlight</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <style>
+        .highlight {
+            background-color: yellow;
+        }
+    </style>
+</head>
+<body>
+    <h2>Императивный способ (jQuery)</h2>
+    <p id="myParagraph">Этот текст можно подсветить.</p>
+    <button id="toggleBtn">Подсветить/Убрать подсветку</button>
+
+    <script>
+        $(document).ready(function() {
+            $('#toggleBtn').click(function() {
+                $('#myParagraph').toggleClass('highlight');
+            });
+        });
+    </script>
+</body>
+</html>

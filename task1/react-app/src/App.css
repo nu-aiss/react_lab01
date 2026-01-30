@@ -1,0 +1,13 @@
+.highlight {
+  background-color: yellow;
+}
+
+.App {
+  font-family: Arial, sans-serif;
+  margin: 2rem;
+}
+
+button {
+  margin-right: 10px;
+  padding: 5px 10px;
+}
